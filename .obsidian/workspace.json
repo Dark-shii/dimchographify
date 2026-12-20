@@ -1,0 +1,186 @@
+{
+  "main": {
+    "id": "fcd57cb25549b6ea",
+    "type": "split",
+    "children": [
+      {
+        "id": "21ac82974c65d291",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c558bd6166cacb06",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Нов раздел"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6b24ddf180e9a4bb",
+    "type": "split",
+    "children": [
+      {
+        "id": "6d6f2600a46c8413",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4a5f3bf6e531f25a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файлове"
+            }
+          },
+          {
+            "id": "6066d678f47e5feb",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Търсене"
+            }
+          },
+          {
+            "id": "bbb6bcb396fb8570",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Отметки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "06c40baf2ef26268",
+    "type": "split",
+    "children": [
+      {
+        "id": "c162dd464a805c30",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4bfbead8df8360ff",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратни връзки"
+            }
+          },
+          {
+            "id": "165b29c26eb33d54",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Изходящи връзки"
+            }
+          },
+          {
+            "id": "96d1051024e3e58d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Етикети"
+            }
+          },
+          {
+            "id": "613012c91a6d0cba",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Всички свойства"
+            }
+          },
+          {
+            "id": "5f9b4eac06c228a3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Бърз преглед": false,
+      "graph:Графичен изглед": false,
+      "canvas:Създайте ново платно": false,
+      "daily-notes:Отвори днешната дневна бележка": false,
+      "templates:Вмъкване на шаблон": false,
+      "command-palette:Отвори палитрата с команди": false,
+      "bases:Създай нова база": false
+    }
+  },
+  "active": "4a5f3bf6e531f25a",
+  "lastOpenFiles": []
+}
