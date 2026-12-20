@@ -5,7 +5,7 @@ Pure math, no bpy, so the shape can be checked with plain Python.
 
 from .shapes import piecewise_smooth, smoothstep
 
-ARCH_SCALE = 1.13  # wheel-arch radius relative to the wheel radius
+ARCH_SCALE = 1.18  # wheel-arch radius relative to the wheel radius
 
 
 def half_width(spec, t):

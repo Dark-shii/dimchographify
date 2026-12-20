@@ -94,7 +94,10 @@ def build_cabin(spec, collection, mats):
     bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
     bm.normal_update()
     for f in bm.faces:
-        f.material_index = 0 if f.normal.z > 0.82 else 1  # roof = paint, rest = glass
+        # roof (between the top of the windshield and the top of the back glass) = paint
+        t = spec.t_at(f.calc_center_median().x)
+        on_roof = spec.roof_front - 0.015 <= t <= spec.roof_rear + 0.015
+        f.material_index = 0 if (on_roof and f.normal.z > 0.55) else 1
     mesh = mb.finish_mesh(bm, f"{spec.name} Cabin")
     cabin = mb.new_object(f"{spec.name} Cabin", mesh, collection, [mats["paint"], mats["glass"]])
     sub = cabin.modifiers.new("Smooth", "SUBSURF")

@@ -71,7 +71,7 @@ def build_wheels(spec, collection, mats):
     wheels = []
     for label, ax in (("Front", spec.front_axle_x), ("Rear", spec.rear_axle_x)):
         hw = half_width(spec, spec.t_at(ax))
-        y = hw - spec.wheel_width / 2 - 0.035
+        y = hw - spec.wheel_width / 2 - 0.02
         for side, sign in (("Left", 1), ("Right", -1)):
             obj = mb.new_object(f"{spec.name} Wheel {label} {side}", mesh, collection)
             obj.location = (ax, sign * y, spec.wheel_radius)
