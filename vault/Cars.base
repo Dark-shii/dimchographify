@@ -1,0 +1,55 @@
+filters:
+  and:
+    - file.inFolder("Cars")
+    - 'file.ext == "md"'
+
+formulas:
+  wheelbase_ratio: '(wheelbase / length).toFixed(2)'
+  stance: '(width / height).toFixed(2)'
+
+properties:
+  note.body_type:
+    displayName: Type
+  note.status:
+    displayName: Status
+  note.body_color:
+    displayName: Color
+  formula.wheelbase_ratio:
+    displayName: "Wheelbase / length"
+  formula.stance:
+    displayName: "Width / height"
+
+views:
+  - type: table
+    name: "All cars"
+    sort:
+      - property: file.name
+        direction: ASC
+    order:
+      - file.name
+      - body_type
+      - status
+      - length
+      - width
+      - height
+      - wheelbase
+      - wheel_radius
+      - formula.wheelbase_ratio
+      - formula.stance
+      - body_color
+    summaries:
+      length: Average
+      height: Average
+
+  - type: kanban
+    name: "Progress"
+    groupBy:
+      property: note.status
+      direction: ASC
+    groupOrder:
+      - concept
+      - modeling
+      - done
+    order:
+      - file.name
+      - body_type

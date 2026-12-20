@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {"id": "notes", "type": "file", "file": "Cars/Sedan.md", "x": -760, "y": -140, "width": 360, "height": 280, "color": "5"},
+    {"id": "notes-label", "type": "text", "text": "## 1. Design\nA car note in `Cars/`. Its properties are the design.", "x": -760, "y": -280, "width": 360, "height": 110},
+    {"id": "spec", "type": "text", "text": "## 2. Read\n`vault.py` reads the properties\n`spec.py` turns them into a `CarSpec` and checks them\n`profiles.py` checks the wheel arches", "x": -300, "y": -140, "width": 340, "height": 200, "color": "4"},
+    {"id": "build", "type": "text", "text": "## 3. Build in Blender\n`build.py` → `build_car`\n- `body.py`: lower body + arches, cabin\n- `wheels.py`: 4 wheels\n- `details.py`: lights, grille, mirrors\n- `materials.py`: paint, glass, rubber\n- `studio.py`: floor, lights, camera", "x": 140, "y": -180, "width": 360, "height": 280, "color": "6"},
+    {"id": "render", "type": "file", "file": "Renders/Sedan.png", "x": 600, "y": -160, "width": 400, "height": 240},
+    {"id": "render-label", "type": "text", "text": "## 4. Render + save\n`Renders/<name>.png` appears in the note\n`blends/<name>.blend` to keep modeling by hand", "x": 600, "y": 120, "width": 400, "height": 130, "color": "3"},
+    {"id": "graphify", "type": "text", "text": "## Graphify\nIndexes the `carforge` code from GitHub.\nAsk: *what calls `half_width`?*\n*what breaks if I change `CarSpec`?*", "x": 140, "y": 180, "width": 360, "height": 170, "color": "2"},
+    {"id": "params", "type": "file", "file": "Guides/Parameters.md", "x": -760, "y": 200, "width": 360, "height": 200}
+  ],
+  "edges": [
+    {"id": "e1", "fromNode": "notes", "fromSide": "right", "toNode": "spec", "toSide": "left", "label": "properties"},
+    {"id": "e2", "fromNode": "spec", "fromSide": "right", "toNode": "build", "toSide": "left", "label": "CarSpec"},
+    {"id": "e3", "fromNode": "build", "fromSide": "right", "toNode": "render", "toSide": "left", "label": "render"},
+    {"id": "e4", "fromNode": "render", "fromSide": "top", "toNode": "notes", "toSide": "top", "label": "embedded in the note"},
+    {"id": "e5", "fromNode": "graphify", "fromSide": "top", "toNode": "build", "toSide": "bottom", "label": "maps the code"},
+    {"id": "e6", "fromNode": "params", "fromSide": "top", "toNode": "notes", "toSide": "bottom", "label": "explains"}
+  ]
+}
